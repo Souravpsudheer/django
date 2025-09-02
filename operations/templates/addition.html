@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+<div class="container w-50 m-auto mt-3 p-3 border border-1 shadow text-center">
+<h1>view addition</h1>
+    <form method="post">
+        {% csrf_token %}
+        <div class="mb-5 mt-3">
+            <label class="form-label">number1</label>
+            <input type="number" name="n1" class="form-control">
+        </div>
+        <div class="mb-5">
+            <label class="form-label">number2</label>
+            <input type="number" name="n2" class="form-control">
+
+            <div class="mb-5">
+
+            <input type="submit" class="btn btn-secondary mt-3" value="ADD">
+        </div>
+        </div>
+
+    {% if result %}
+        sum is:{{result}}
+    {% endif %}
+
+
+
+
+    </form>
+
+
+    </div>
+</body>
+</html>
